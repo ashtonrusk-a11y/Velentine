@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Payton ❤️</title>
+<style>
+body{
+  text-align:center;
+  font-family:sans-serif;
+  background:linear-gradient(to bottom,#ff9a9e,#fecfef);
+  overflow:hidden;
+}
+h1{margin-top:100px;}
+button{
+  padding:15px 30px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  position:absolute;
+}
+#yes{
+  background:#ff4b7d;
+  color:white;
+  left:50%;
+  transform:translateX(-50%);
+  top:300px;
+}
+#no{
+  background:gray;
+  color:white;
+  left:50%;
+  transform:translateX(-50%);
+  top:380px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hey Payton 💕</h1>
+<h2>Will you be my Valentine?</h2>
+
+<button id="yes" onclick="alert('Payton ❤️ You just made me the happiest guy alive! – Ashton')">
+YES 💖
+</button>
+
+<button id="no">No 😢</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+function moveButton(){
+  const x = Math.random() * (window.innerWidth - 120);
+  const y = Math.random() * (window.innerHeight - 60);
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+}
+
+noBtn.addEventListener("mouseover", moveButton);
+noBtn.addEventListener("touchstart", moveButton);
+</script>
+
+</body>
+</html>
